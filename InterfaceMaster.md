@@ -6,7 +6,7 @@ This page has links to documentation and usage of the InterfaceMaster applicatio
 
 ## Usage ##
   * VirtualGages
-  * [[Using Batch Conversion|InterfaceMasterBatchConversion]
+  * [[Using Batch Conversion|InterfaceMasterBatchConversion]]
   * FlowDistribution
 
 ## Technical ##
