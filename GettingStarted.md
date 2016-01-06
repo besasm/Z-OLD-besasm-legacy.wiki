@@ -10,7 +10,7 @@ This project holds legacy code for examination
   * [[EMGAATS]]
 
 # Build Environments #
-  * [Delphi Build Environment](DelphiBuildEnvironment.md)
+  * [[DelphiBuildEnvironment]]
 
 # Issue Tracking #
 When tracking issues for legacy code, please use the following labels when filing a new issue:
@@ -23,7 +23,7 @@ When tracking issues for legacy code, please use the following labels when filin
 > etc.  The Labels section now has these labels that will appear on the dropdown.
 
 # Checking out code #
-  * [Assembling Alternatives Toolkit Source](AssemblingAlternativesToolkitSource.md)
+  * [[AssemblingAlternativesToolkitSource]]
 
 # Code discussion #
 
