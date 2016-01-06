@@ -3,11 +3,11 @@
 This project holds legacy code for examination
 
 # Applications #
-  * ArcSpooler
-  * InterfaceMaster
-  * CostEstimator
-  * [SWSPFieldData](SWSPFieldData.md) interim interface
-  * [EMGAATS](EMGAATS.md)
+  * [[ArcSpooler]]
+  * [[InterfaceMaster]]
+  * [[CostEstimator]]
+  * [[SWSPFieldData]] interim interface
+  * [[EMGAATS]]
 
 # Build Environments #
   * [Delphi Build Environment](DelphiBuildEnvironment.md)
