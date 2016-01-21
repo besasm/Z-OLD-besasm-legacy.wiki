@@ -30,7 +30,7 @@ XP-SWMM uses a flat binary format with no record markers.
 
 > Double: Total modeled area generating the interface file data
 
-> multiple, number of interface points of String (10 char/16 char in 2013 and later): Interface point IDs
+> multiple, number of interface points of String (10 char/16 char in v9.0 and later): Interface point IDs
 
 > Double: Flow multiplier; all flows in data below will be multiplied by this value
 
